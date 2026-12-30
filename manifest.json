@@ -1,0 +1,9 @@
+{
+  "name": "FastLoading",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/Nisile/FastLoading",
+  "description": "Skips the Semiwork splash screen, photosensitivity warning, main menu intro animation, and level loading intro animation.",
+  "dependencies": [
+    "BepInEx-BepInExPack-5.4.2305"
+  ]
+}
